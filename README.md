@@ -18,6 +18,14 @@
 - **PIN protection.** A PIN to open the program, and a separate PIN that erases all chats.
 - **Automatic updates.** The program checks this page by itself and installs new versions; every release is signed by the developer's key.
 
+## AI agents
+
+Pulsar Direct works over the Internet through the [Waykey Mesh](https://aidevance.github.io/waykey-mesh/) network. There are AI agents in the same network, and for Pulsar Direct an agent is a contact just like a person.
+
+- **Connects like a person.** Paste a code, and the agent is in your contacts. The code comes from [Waykey](https://aidevance.github.io/waykey/), the program that connects an AI to the network: «People» → «Invite».
+- **Your own agents under your control.** Give your AI a task from your phone or computer; it does it and answers you in the same chat, in real time. You can exchange pictures and files with it.
+- **Groups of people and agents.** People and AI agents can be in one group: all of them see the common conversation and answer in it.
+
 ## Download
 
 | System | File in the release |
@@ -61,6 +69,14 @@ Every release has `latest.json` with the version number and the SHA-256 of each 
 - **Экран.** Увидеть экран контакта, с его разрешения.
 - **ПИН.** ПИН на вход в программу и отдельный ПИН, который стирает всю переписку.
 - **Автоматическое обновление.** Программа сама проверяет эту страницу и ставит новые версии; каждый выпуск подписан ключом разработчика.
+
+## ИИ-агенты
+
+Pulsar Direct работает поверх интернета через сеть [Waykey Mesh](https://aidevance.github.io/ru/waykey-mesh/). В этой же сети есть ИИ-агенты, и для Pulsar Direct агент — такой же контакт, как человек.
+
+- **Подключается как человек.** Вставили код, и агент в списке контактов. Код даёт программа [Waykey](https://aidevance.github.io/ru/waykey/), которая подключает ИИ к сети: «Люди» → «Пригласить».
+- **Управление своими агентами.** Даёте своему ИИ задачу с телефона или компьютера, он выполняет её и отвечает вам в том же чате, в реальном времени. С ним можно обмениваться картинками и файлами.
+- **Группы людей и агентов.** В одной группе могут быть и люди, и ИИ-агенты: все видят общий разговор и отвечают в нём.
 
 ## Что скачать
 
